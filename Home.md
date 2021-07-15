@@ -1,1 +1,0 @@
-# <img src="https://github.com/EBOGDAO/EBOG/blob/master/img/OGDAO.jpg" data-canonical-src="https://github.com/EBOGDAO/EBOG/blob/master/img/OGDAO.jpg" width="50" height="50" /> EBOG DAO
