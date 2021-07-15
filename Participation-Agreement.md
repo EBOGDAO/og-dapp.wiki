@@ -1,7 +1,4 @@
-# <img src="https://github.com/EBOGDAO/EBOG/blob/master/img/OGDAO.jpg" data-canonical-src="https://github.com/EBOGDAO/EBOG/blob/master/img/OGDAO.jpg" width="50" height="50" /> EBOG DAO
-
-## Smart Contracts:
-### [EBOGAgreement.sol](https://github.com/EBOGDAO/EBOG_Agreement/blob/main/contracts/EBOGAgreement.sol)
+# [EBOGAgreement.sol](https://github.com/EBOGDAO/EBOG_Agreement/blob/main/contracts/EBOGAgreement.sol)
 #### <img src="https://ethereum.org/static/a183661dd70e0e5c70689a0ec95ef0ba/31987/eth-diamond-purple.png" data-canonical-src="https://ethereum.org/static/a183661dd70e0e5c70689a0ec95ef0ba/31987/eth-diamond-purple.png" width="11" height="17" /> Ethereum 
 
 Mainnet:
