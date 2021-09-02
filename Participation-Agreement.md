@@ -1,17 +1,13 @@
+
+
 # [Agreement.sol](https://github.com/EBOGDAO/og-dapp/blob/master/contracts/Agreement.sol)
-#### <img src="https://ethereum.org/static/a183661dd70e0e5c70689a0ec95ef0ba/31987/eth-diamond-purple.png" data-canonical-src="https://ethereum.org/static/a183661dd70e0e5c70689a0ec95ef0ba/31987/eth-diamond-purple.png" width="11" height="17" /> Ethereum 
+### <img src="https://pbs.twimg.com/profile_images/1366339686432579587/THNz1DZm_400x400.png" data-canonical-src="https://pbs.twimg.com/profile_images/1366339686432579587/THNz1DZm_400x400.png" width="20" height="20" /> Polygon Network
 
-Mainnet:
 ``` 
-Coming Soon
+0x0F870BBFD802b1195A549612698d8D1549550621
 ```
 
-Rinkeby: 
-``` 
-0x635b4Cc4ef93A263A0A7b7A15F53C03549a9BBA9
-```
-
-## Participation Agreement
+## <img src="https://github.com/EBOGDAO/og-dapp/blob/master/frontend/public/logos/og-dao.png" data-canonical-src="https://github.com/EBOGDAO/og-dapp/blob/master/frontend/public/logos/og-dao.png" width="30" height="30" />  Participation Agreement
 Please read this participation agreement ("agreement") carefully before confirming your intent to be bound by it and participating in the EBOG DAO. This agreement includes the terms of participation in the EBOG DAO. You understand, agree, and confirm that:
 1. The EBOG DAO is an experiment in the field of decentralized governance structures, in which participation is entirely at your own risk;
 2. This agreement has legal consequences and by entering into this agreement you release all rights, claims, or other causes of action whether in equity or law you may have against EBOG DAO service providers or other EBOG DAO participants.  
@@ -29,4 +25,9 @@ If you do not opt-in or out, you are still a member of the EBOG DAO. You still h
 
 <hr>
 
-### This proposal is property of <img src="https://github.com/EBOGDAO/og-dapp/blob/master/frontend/public/logos/og-dao-v2.png" data-canonical-src="https://github.com/EBOGDAO/og-dapp/blob/master/frontend/public/logos/og-dao-v2.png" width="25" height="25" /> OGDAO
+### This proposal is property of the OGDAO
+
+<br>
+
+# <img src="https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/logo.svg" alt="OpenZeppelin" height="20px">
+These contracts are from [OpenZepplin](https://github.com/OpenZeppelin/openzeppelin-contracts) community-vetted code.
