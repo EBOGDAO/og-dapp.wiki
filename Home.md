@@ -9,4 +9,4 @@
 
 Follow us as we build:
 
-1. [OG DAO Participation Agreement Contract](https://github.com/EBOGDAO/og-dapp/wiki/Participation-Agreement)
+1.  [OG DAO Participation Agreement Contract](https://github.com/EBOGDAO/og-dapp/wiki/Participation-Agreement) <img src="https://pbs.twimg.com/profile_images/1366339686432579587/THNz1DZm_400x400.png" data-canonical-src="https://pbs.twimg.com/profile_images/1366339686432579587/THNz1DZm_400x400.png" width="20" height="20" />
