@@ -7,6 +7,6 @@
 
  The newly formed OG DAO consists of 775 members, brought together by the support of EulerBeats. 
 
-Follow us as we build on the Ethereum Network:
+Follow us as we build:
 
 1. [OG DAO Participation Agreement Contract](https://github.com/EBOGDAO/og-dapp/wiki/Participation-Agreement)
