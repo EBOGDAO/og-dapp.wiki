@@ -10,9 +10,9 @@ Please read this participation "agreement" carefully before confirming your inte
 
 There are 2 options;
 
-a.) I, the owner of this address, Opt-out completely from the OG DAO.
+  a.) I, the owner of this address, Opt-out completely from the OG DAO.
 
-b.) I, the owner of this address, Opt-in to the OG DAO. I have read and agreed to the participation agreement below.
+  b.) I, the owner of this address, Opt-in to the OG DAO. I have read and agreed to the participation agreement below.
 
 If you do not opt-in or out, you are still a member of the OG DAO. You still have the same voting power, however you will not receive airdrops, payments, or other benefits. This is to protect the OG DAO, it’s members, and assets.
 
