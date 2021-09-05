@@ -20,7 +20,7 @@ If you do not opt-in or out, you are still a member of the OG DAO. You still hav
 
 <hr>
 
-### This proposal is property of the OGDAO
+#### This proposal is property of the OGDAO
 
 <br>
 
